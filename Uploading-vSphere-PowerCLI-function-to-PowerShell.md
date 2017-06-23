@@ -1,4 +1,4 @@
- function LoadSnapins(){ 
+ function LoadSnapins(){
    $snapinList = @( "VMware.VimAutomation.Core", "VMware.VimAutomation.Vds", "VMware.VimAutomation.License", "VMware.DeployAutomation", "VMware.ImageBuilder", "VMware.VimAutomation.Cloud", "VMware.VimAutomation.Storage")  
 
    $loaded = Get-PSSnapin -Name $snapinList -ErrorAction SilentlyContinue | % {$_.Name} 
